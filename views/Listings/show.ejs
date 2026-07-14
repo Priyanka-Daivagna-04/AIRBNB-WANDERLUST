@@ -1,0 +1,42 @@
+<%  layout("/Layouts/boilerplate")-%>
+<body>
+
+  <div class="container">
+    <h1><%= listing.title %></h1>
+
+    <% if (listing.image && listing.image.url) { %>
+      <img src="<%= listing.image.url %>" alt="Listing Image">
+    <% } %>
+
+    <div class="info">
+      <span class="label">Description:</span>
+      <p><%= listing.description %></p>
+    </div>
+
+    <div class="info">
+      <span class="label">Price:</span>
+      <p>₹ <%= listing.price.toLocaleString("en-IN") %></p>
+    </div>
+
+    <div class="info">
+      <span class="label">Location:</span>
+      <%= listing.location %>, <%= listing.country %>
+    </div>
+
+    <div class="buttons">
+      <form action="/listings/edit/<%= listing._id %>" method="GET">
+        <button class="edit-btn">Edit</button>
+      </form>
+
+      <form action="/listings/<%= listing._id %>?_method=DELETE" method="POST">
+        <button class="delete-btn">Delete</button>
+      </form>
+    </div>
+
+    <form action="/listings" method="GET">
+      <button class="back-btn">Back to Listings</button>
+    </form>
+
+  </div>
+
+</body>

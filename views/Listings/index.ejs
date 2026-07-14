@@ -1,0 +1,43 @@
+<% layout('Layouts/boilerplate') -%>
+<body>
+    <!-- <form action="/listings/new" method="get">
+        <button>New AIRBNB</button>
+    </form> -->
+    <div class="row row-cols-lg-3 row-cols-md-2 row-cols-sm-1">
+        <% for( let list of allListings) { %>
+    <a href="/listings/<%= list._id %>" class="listing-link">
+        <div class="card col">
+  <img src="<%= list.image.url %>" class="card-img-top" alt="listing_image" style="height: 20rem;">
+  <div class="card-img-overlay">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Card</p>
+    <p class="card-text"><small>Last updated 3 mins ago</small></p>
+  </div>
+  <div class="card-body">
+    <p class="card-text">
+        Title:<%= list.title %> <br/>
+        Price: ₹ <%= list.price.toLocaleString("en-IN") %>/night <br/>
+        Location:<%= list.location %>
+
+    </p>
+  </div>
+</div>
+    </a>
+  <% } %>
+
+    </div>
+    
+    <% for( let list of allListings) { %>
+       <!-- <form action="/listings/<%- list._id %>" method="get"> -->
+        <li><a href="/listings/<%= list._id %>" ><%= list.title %></a>
+        <!-- </form> -->
+ 
+    <form action="/listings/edit/<%= list._id %>" method="get">
+        <button>edit listing</button>
+    </form>
+     <form action="/listings/<%= list._id %>?_method=DELETE" method="post" onsubmit="return confirmDelete()">
+        <button type="submit" >delete listing</button>
+    </form>
+</li>
+    <% } %>
+</body>

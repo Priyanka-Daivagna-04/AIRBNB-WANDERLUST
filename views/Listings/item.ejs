@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Individual Item By Id</title>
+  </head>
+  <body>
+    <div class="box">
+      <p>Title: <%= listItem.title %></p>
+      <p>Description: <%= listItem.description %></p>
+      <img src="<%= listItem.image.url %>" alt="list.filename" />
+      <p>Price: ₹ <%= listItem.price.toLocaleString("en-IN") %></p>
+      <p>Location: <%- listItem.location %></p>
+      <p>Country: <%= listItem.country %></p>
+    </div>
+    <hr />
+  </body>
+</html>

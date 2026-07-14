@@ -1,0 +1,66 @@
+<% layout("/Layouts/boilerplate") %>
+  <body>
+     <div class="row">
+        <div class="col-8 offset-2">
+    <div class="container">
+      <h1>Create New Listing</h1>
+     
+          <form action="/listings" method="POST">
+            <div class="mb-3">
+              <label for="title" class="form-label">Enter title</label>
+              <input placeholder="add a catchy title" type="text" name="title" required class="form-control" />
+            </div>
+
+            <div class="mb-3">
+              <label for="description" class="form-label">Description</label>
+              <textarea
+                class="form-control"
+                name="description"
+                rows="2"
+              ></textarea>
+            </div>
+
+            <div class="mb-3">
+              <label for="image[url]" class="form-label">Image URL</label>
+              <input
+                class="form-control"
+                type="text"
+                name="image[url]"
+                placeholder="Optional"
+              />
+            </div>
+            <div>
+              <label class="form-label" for="image[filename]"
+                >Image Filename</label
+              >
+              <input
+                class="form-control"
+                type="text"
+                name="image[filename]"
+                placeholder="Optional"
+              />
+            </div>
+
+            <div class="mb-3">
+              <label for="price" class="form-label">Price</label>
+              <input class="form-control" type="number" name="price" />
+            </div>
+            <div class="row">
+              <div class="mb-3 col-md-4">
+                <label for="location" class="form-label">Location</label>
+                <input type="text" name="location" class="form-control" />
+              </div>
+        
+            <div class="mb-3 col-md-8">
+              <label for="country" class="form-label">Country</label>
+              <input type="text" name="country" class="form-control" />
+            </div>
+
+            <button class="add-btn" type="submit">Create Listing</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+```

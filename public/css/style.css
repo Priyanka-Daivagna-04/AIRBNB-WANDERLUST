@@ -1,0 +1,153 @@
+
+.box{
+    display: inline-block;
+    border: 5px solid black;
+    background-color: rgb(181, 234, 234);
+    display: flex;
+    flex-direction: column;
+}
+
+body {
+      
+      background: #f4f6f8;
+       flex-direction: column;
+    min-height: 100vh;
+    }
+
+.container{
+  flex:1;
+}
+.plus-jakarta-sans body {
+  font-family: "Plus Jakarta Sans", sans-serif !important;
+  font-optical-sizing: auto;
+}
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    /* img {
+      width: 100px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    } */
+
+    .info {
+      margin-bottom: 12px;
+      font-size: 16px;
+    }
+
+    .label {
+      font-weight: bold;
+    }
+
+    .buttons {
+      margin-top: 20px;
+      display: flex;
+      gap: 10px;
+    }
+
+    button {
+      flex: 1;
+      padding: 10px;
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .edit-btn {
+      background: #28a745;
+      color: white;
+    }
+
+    .delete-btn {
+      background: #dc3545;
+      color: white;
+    }
+
+    .back-btn {
+      margin-top: 15px;
+      background: #007bff;
+      color: white;
+      width: 100%;
+      padding: 10px;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+    .navbar{
+      height: 5rem;
+      background-color: white;
+    }
+
+    .fa-compass{
+      color: #fe424d;
+      font-size: 2rem;
+    }
+
+    .nav-link{
+      color: #222222 !important;
+    }
+    /* footer */
+    .f-info-links a{
+      text-decoration: none;
+      color: #222222;
+    }
+
+    .f-info-links a:hover{
+      text-decoration: underline;
+      color: #222222;
+    }
+    .f-info{
+      text-align: center;
+      height: 8rem;
+      background-color: #ebebeb;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: space-evenly;
+    }
+  
+    .f-info-socials,.f-info-links,.f-info-brand{
+      width: 100%;
+      font-size: 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+/* card */
+.card{
+  border: none !important;
+  margin-bottom: 2rem;
+}
+.card-img-top{
+  border-radius: 1rem !important;
+  width: 100% !important;
+  object-fit: cover;
+ 
+}
+
+.card-body{
+   padding: 0 !important;
+}
+.listing-link{
+  text-decoration: none ;
+}
+
+.card-img-overlay{
+  opacity: 0;
+}
+
+.card-img-overlay:hover{
+  opacity: 0.2;
+  background-color:white;
+}
+
+.add-btn{
+  background-color:  #fe424d;
+}

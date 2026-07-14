@@ -1,0 +1,91 @@
+<% layout("/Layouts/boilerplate") %>
+  <body>
+    <div class="container">
+      <h1>Edit Listing</h1>
+      <div class="row">
+        <div class="col-8 offset-2">
+          <div class="container">
+      <!-- PUT method using method-override -->
+
+      <form action="/listings/<%= listing._id %>?_method=PUT" method="POST">
+        
+        <!-- Title (READ ONLY) -->
+        <div class="mb-3">
+        <label class="form-label">Title</label>
+        <input class="form-control"
+          type="text" 
+          value="<%= listing.title %>" 
+          readonly 
+          class="readonly"
+        />
+        </div>
+
+        <div class="mb-3">
+        <!-- Description -->
+        <label class="form-label">Description</label>
+        <textarea class="form-control" name="description" rows="2"><%= listing.description %></textarea>
+        </div>
+       
+
+        <div class="mb-3">
+        <!-- Image URL -->
+        <label class="form-label">Image URL</label>
+        <input class="form-control"
+          type="text" 
+          name="image[url]" 
+          value="<%= listing.image.url %>" 
+        />
+        </div>
+
+        <div class="mb-3">
+        <!-- Image Filename -->
+        <label class="form-label">Image Filename</label>
+        <input class="form-control"
+          type="text" 
+          name="image[filename]" 
+          value="<%= listing.image.filename %>" 
+        />
+        </div>
+
+        <div class="mb-3">
+
+        <!-- Price -->
+        <label class="form-label">Price</label>
+        <input class="form-control"
+          type="number" 
+          name="price" 
+          value="<%= listing.price %>" 
+        />
+        </div>
+
+<div class="row">
+        <div class="col-mb-4">
+        <!-- Location -->
+        <label class="form-label">Location</label>
+        <input class="form-control"
+          type="text" 
+          name="location" 
+          value="<%= listing.location %>" 
+        />
+        </div>
+
+        <div class="col-mb-8">
+        <!-- Country -->
+        <label class="form-label">Country</label>
+        <input class="form-control"
+          type="text" 
+          name="country" 
+          value="<%= listing.country %>" 
+        />
+        </div>
+        </div>
+
+        <button type="submit">Update Listing</button>
+      </form>
+      </div>
+      </div>
+
+
+    </div>
+  </body>
+</html>
